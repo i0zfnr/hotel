@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Luxe Hotel | Luxury Accommodations</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Added 'display=swap' for better font loading performance -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>Grand Luxe</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#rooms" class="nav-link">Rooms</a></li>
+                    <li class="nav-item"><a href="#amenities" class="nav-link">Amenities</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" role="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Experience Luxury & Comfort</h1>
+            <p>Welcome to Grand Luxe Hotel, where elegance meets modern comfort in the heart of the city.</p>
+            <div class="hero-buttons">
+                <a href="#rooms" class="btn btn-primary">Book Now</a>
+                <a href="#gallery" class="btn btn-secondary">View Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Welcome to Grand Luxe Hotel</h2>
+                    <p>Established in 2005, Grand Luxe Hotel has been providing exceptional hospitality experiences for over 15 years. Our commitment to excellence and attention to detail ensures every guest enjoys a memorable stay.</p>
+                    <p>Located in the city center, we offer easy access to business districts, shopping centers, and cultural attractions.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <span class="feature-icon" role="img" aria-label="Star icon">⭐</span>
+                            <h3>5-Star Service</h3>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon" role="img" aria-label="Location pin icon">📍</span>
+                            <h3>Prime Location</h3>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon" role="img" aria-label="Swimming pool icon">🏊</span>
+                            <h3>Luxury Amenities</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <!-- Responsive and lazy-loaded image -->
+                    <img
+                        src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        srcset="
+                            https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                            https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80 600w,
+                            https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w
+                        "
+                        sizes="(max-width: 768px) 100vw, 50vw"
+                        alt="Hotel Lobby"
+                        loading="lazy"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms">
+        <div class="container">
+            <h2 class="section-title">Our Rooms & Suites</h2>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <!-- Responsive and lazy-loaded image -->
+                        <img
+                            src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            srcset="
+                                https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                                https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80 600w,
+                                https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w
+                            "
+                            sizes="(max-width: 768px) 100vw, 33vw"
+                            alt="Deluxe Room"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe Room</h3>
+                        <p>Spacious room with city views, king-size bed, and modern amenities.</p>
+                        <div class="room-price">$199/night</div>
+                        <button class="btn btn-primary book-btn" data-room="Deluxe Room">Book Now</button>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image">
+                        <!-- Responsive and lazy-loaded image -->
+                        <img
+                            src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            srcset="
+                                https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                                https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80 600w,
+                                https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w
+                            "
+                            sizes="(max-width: 768px) 100vw, 33vw"
+                            alt="Executive Suite"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="room-info">
+                        <h3>Executive Suite</h3>
+                        <p>Luxurious suite with separate living area, premium furnishings, and panoramic views.</p>
+                        <div class="room-price">$299/night</div>
+                        <button class="btn btn-primary book-btn" data-room="Executive Suite">Book Now</button>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image">
+                        <!-- Responsive and lazy-loaded image -->
+                        <img
+                            src="https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                            srcset="
+                                https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                                https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80 600w,
+                                https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w
+                            "
+                            sizes="(max-width: 768px) 100vw, 33vw"
+                            alt="Presidential Suite"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="room-info">
+                        <h3>Presidential Suite</h3>
+                        <p>Our most luxurious accommodation with private terrace, jacuzzi, and butler service.</p>
+                        <div class="room-price">$499/night</div>
+                        <button class="btn btn-primary book-btn" data-room="Presidential Suite">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="amenities">
+        <div class="container">
+            <h2 class="section-title">Hotel Amenities</h2>
+            <div class="amenities-grid">
+                <div class="amenity">
+                    <div class="amenity-icon" role="img" aria-label="Infinity pool icon">🏊</div>
+                    <h3>Infinity Pool</h3>
+                    <p>Rooftop infinity pool with stunning city views</p>
+                </div>
+                <div class="amenity">
+                    <div class="amenity-icon" role="img" aria-label="Dining icon">🍽️</div>
+                    <h3>Fine Dining</h3>
+                    <p>Multiple restaurants offering international cuisine</p>
+                </div>
+                <div class="amenity">
+                    <div class="amenity-icon" role="img" aria-label="Spa and wellness icon">💆</div>
+                    <h3>Spa & Wellness</h3>
+                    <p>Full-service spa, sauna, and fitness center</p>
+                </div>
+                <div class="amenity">
+                    <div class="amenity-icon" role="img" aria-label="Car icon">🚗</div>
+                    <h3>Valet Parking</h3>
+                    <p>Complimentary valet parking for all guests</p>
+                </div>
+                <div class="amenity">
+                    <div class="amenity-icon" role="img" aria-label="WiFi icon">📶</div>
+                    <h3>High-Speed WiFi</h3>
+                    <p>Complimentary high-speed internet throughout the hotel</p>
+                </div>
+                <div class="amenity">
+                    <div class="amenity-icon" role="img" aria-label="Building icon">🏢</div>
+                    <h3>Business Center</h3>
+                    <p>Fully equipped business center and meeting rooms</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <!-- Responsive and lazy-loaded image -->
+                    <img
+                        src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        srcset="
+                            https://images.unsplash.com/photo-1564501049412-61c2a3083791?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                            https://images.unsplash.com/photo-1564501049412-61c2a3083791?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80 600w,
+                            https://images.unsplash.com/photo-1564501049412-61c2a3083791?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w
+                        "
+                        sizes="(max-width: 768px) 100vw, 25vw"
+                        alt="Hotel Exterior"
+                        loading="lazy"
+                    >
+                </div>
+                <div class="gallery-item">
+                    <!-- Responsive and lazy-loaded image -->
+                    <img
+                        src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        srcset="
+                            https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                            https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80 600w,
+                            https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w
+                        "
+                        sizes="(max-width: 768px) 100vw, 25vw"
+                        alt="Lobby"
+                        loading="lazy"
+                    >
+                </div>
+                <div class="gallery-item">
+                    <!-- Responsive and lazy-loaded image -->
+                    <img
+                        src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        srcset="
+                            https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                            https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80 600w,
+                            https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w
+                        "
+                        sizes="(max-width: 768px) 100vw, 25vw"
+                        alt="Pool"
+                        loading="lazy"
+                    >
+                </div>
+                <div class="gallery-item">
+                    <!-- Responsive and lazy-loaded image -->
+                    <img
+                        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        srcset="
+                            https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                            https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80 600w,
+                            https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w
+                        "
+                        sizes="(max-width: 768px) 100vw, 25vw"
+                        alt="Restaurant"
+                        loading="lazy"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Contact Us</h2>
+                    <div class="contact-item">
+                        <h3>Address</h3>
+                        <p>123 Luxury Avenue, City Center, 10001</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p><a href="mailto:info@grandluxehotel.com">info@grandluxehotel.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Social Media</h3>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook">FB</a>
+                            <a href="#" aria-label="Instagram">IG</a>
+                            <a href="#" aria-label="Twitter">TW</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="sr-only">Your Name</label>
+                            <input type="text" id="name" placeholder="Your Name" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="sr-only">Your Email</label>
+                            <input type="email" id="email" placeholder="Your Email" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="sr-only">Your Message</label>
+                            <textarea id="message" placeholder="Your Message" rows="5" required aria-required="true"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Grand Luxe</h2>
+                    <p>Luxury Hotel & Resorts</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#rooms">Rooms</a>
+                    <a href="#amenities">Amenities</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-subscribe">
+                    <p>Subscribe to our newsletter</p>
+                    <form id="newsletterForm">
+                        <label for="newsletter-email" class="sr-only">Your email for newsletter</label>
+                        <input type="email" id="newsletter-email" placeholder="Your email" required aria-required="true">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Grand Luxe Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+        <div class="modal-content">
+            <span class="close" role="button" aria-label="Close booking modal">&times;</span>
+            <h2 id="bookingModalTitle">Book Your Stay</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="bookingRoom">Room Type</label>
+                    <input type="text" id="bookingRoom" readonly aria-readonly="true">
+                </div>
+                <div class="form-group">
+                    <label for="checkin">Check-in Date</label>
+                    <input type="date" id="checkin" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="checkout">Check-out Date</label>
+                    <input type="date" id="checkout" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <select id="guests" required aria-required="true">
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Complete Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
